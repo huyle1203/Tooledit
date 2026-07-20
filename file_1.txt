@@ -1,0 +1,54 @@
+film-translator-pro/
+│
+├── frontend/                  # Next.js 14 (React) + Tailwind CSS (Premium)
+│   ├── public/
+│   ├── src/
+│   │   ├── app/
+│   │   │   ├── (auth)/        # Login/Register
+│   │   │   ├── (dashboard)/   # Admin/Forum/Payment
+│   │   │   └── page.tsx       # Homepage
+│   │   ├── components/
+│   │   │   ├── VideoPlayer.tsx
+│   │   │   ├── PaymentModal.tsx
+│   │   │   └── AdminTable.tsx
+│   │   ├── lib/
+│   │   │   ├── api.ts         # Axios + Auth
+│   │   │   └── utils.ts       # Helper functions
+│   │   └── styles/
+│   │       └── globals.css    # Tailwind + Red-Purple theme
+│   ├── package.json
+│   └── next.config.js
+│
+├── backend/                   # FastAPI (Python) + Uvicorn
+│   ├── app/
+│   │   ├── api/
+│   │   │   ├── auth/
+│   │   │   ├── translation/
+│   │   │   ├── forum/
+│   │   │   └── payment/
+│   │   ├── core/
+│   │   │   ├── config.py
+│   │   │   └── security.py
+│   │   ├── crud/
+│   │   │   ├── user.py
+│   │   │   ├── job.py
+│   │   │   └── payment.py
+│   │   ├── models/
+│   │   │   ├── schemas.py
+│   │   │   └── db.py
+│   │   └── main.py
+│   ├── requirements.txt
+│   └── Dockerfile
+│
+├── scripts/                   # Scripts tự động hóa
+│   ├── download_video.py
+│   ├── generate_subtitles.py
+│   └── merge_audio_video.py
+│
+├── supabase/                  # Schema + Seed Data
+│   ├── schema.sql
+│   └── seed_admin.sql
+│
+├── .env.example               # Cấu hình môi trường
+├── README.md                  # Hướng dẫn deploy
+└── docker-compose.yml         # Cho Render/Railway

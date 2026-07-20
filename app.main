@@ -1,0 +1,3 @@
+  DATABASE_URL=postgresql://user:pass@db:5432/autosubdb
+  SECRET_KEY=your-secret-key
+  FPT_AI_API_KEY=your-fpt-ai-key
